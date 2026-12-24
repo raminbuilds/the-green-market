@@ -1,2 +1,3 @@
 # 🌎 The Green Market
-A stock ticker for the planet.
+
+The planet's vital signs, shown like a trading terminal, using real data.
